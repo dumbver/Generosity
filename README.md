@@ -52,7 +52,7 @@ If it connects, you'll see `Logged in as YourBotName#1234` in the terminal.
 Then in your server, type `^help`.
 
 ## Notes
-- The bot needs to stay running for it to respond — for 24/7 uptime you'd
+- The bot needs to stay running for it to respond, for 24/7 uptime you'd
   eventually host it somewhere (a VPS, Railway, Replit, etc.) rather than
   running it on your own machine.
 - Button responses are "ephemeral" (only visible to whoever clicked) so the
